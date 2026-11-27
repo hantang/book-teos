@@ -23,18 +23,27 @@
 // 2. Quotation
 // ==========================================
 
-#let quotation(body, inset: 0.5em, above: 0.5em, below: 0.5em) = {
+#let quotation(
+  body,
+  inset: 0.5em,
+  above: 0.5em,
+  below: 0.5em,
+) = {
+  linebreak()
   box(
-    inset: inset, // (x: inset, y: 0.3em),
-    // fill: luma(245),
+    inset: inset,
+    // fill: rgb("#ff000022"),
+    // stroke: (paint: red, thickness: 0.5pt),
     // radius: 2pt,
     block(
       width: 100%,
       above: above,
       below: below,
       breakable: false,
+      // fill: rgb("#00ff0022"),
+      // stroke: (paint: green, thickness: 0.5pt),
     )[
-      #quote-style(body, inset: inset)
+      #quote-style([#body #parbreak()], inset: inset)
     ],
   )
 }
@@ -50,7 +59,7 @@
   show-header: true,
   gutter: 12pt,
   row-gutter: 8pt,
-  inset: 1em,
+  inset: 0.5em,
 ) = {
   assert(
     type(left) == array and type(right) == array,
@@ -64,8 +73,7 @@
   let make-cell(body, indent: true) = {
     quote-style(
       if indent {
-        // par()[#body]
-        body + parbreak()
+        [#body #parbreak()]
       } else {
         body
       },
@@ -89,12 +97,15 @@
     )
   }
 
-  box(grid(
-    columns: (1fr, 1fr),
-    column-gutter: gutter,
-    row-gutter: row-gutter,
-    ..cells,
-  ))
+  linebreak()
+  box(
+    grid(
+      columns: (1fr, 1fr),
+      column-gutter: gutter,
+      row-gutter: row-gutter,
+      ..cells,
+    ),
+  )
 }
 
 #let vocabulary(
