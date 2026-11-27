@@ -1,4 +1,4 @@
-#import "../components.typ": compares, quotation, small-upper, vocabulary, index, index-start, index-end
+#import "../components.typ": compares, index, index-end, index-start, quotation, small-upper, vocabulary
 
 = A Few Matters of Form <chap:form>
 
@@ -22,24 +22,29 @@ The exclamation mark is to be reserved for use after true exclamations or comman
 
 / _*Headings.*_: If a manuscript is to be submitted for publication, leave plenty of space at the top of page 1. The editor will need this space to write directions to the compositor. Place the heading, or title, at least a fourth of the way down the page. Leave a blank line, or its equivalent in space, after the heading. On succeeding pages, begin near the top, but not so near as to give a crowded appearance. Omit the period after a title or heading. A question mark or an exclamation point may be used if the heading calls for it.
 
-/ _*Hyphen.*_: When two or more words are combined to form a compound adjective, a hyphen is usually required. "He belonged to the leisure class and enjoyed leisure-class pursuits." "She entered her boat in the round-the-island race." 
+#terms.item(
+  [_*Hyphen.*_],
+  [
+    When two or more words are combined to form a compound adjective, a hyphen is usually required. "He belonged to the leisure class and enjoyed leisure-class pursuits." "She entered her boat in the round-the-island race."
 
-Do not use a hyphen between words that can better be written as one word: water-fowl, waterfowl. Common sense will aid you in the decision, but a dictionary is more reliable. The steady evolution of the language seems to favor union: two words eventually become one, usually after a period of hyphenation. 
-#vocabulary[
-  bed chamber
-  wild life
-  bell boy
+    Do not use a hyphen between words that can better be written as one word: water-fowl, waterfowl. Common sense will aid you in the decision, but a dictionary is more reliable. The steady evolution of the language seems to favor union: two words eventually become one, usually after a period of hyphenation.
+    #vocabulary[
+      bed chamber
+      wild life
+      bell boy
 
-  bed-chamber
-  wild-life
-  bell-boy
+      bed-chamber
+      wild-life
+      bell-boy
 
-  bedchamber
-  wildlife
-  bellboy
-]
+      bedchamber
+      wildlife
+      bellboy
+    ]
 
-The hyphen can play tricks on the unwary, as it did in Chattanooga when two newspapers merged--the _News_ and the _Free Press_. Someone introduced a hyphen into the merger, and the paper became _The Chattanooga News-Free Press_, which sounds as though the paper were news-free, or devoid of news. Obviously, we ask too much of a hyphen when we ask it to cast its spell over words it does not adjoin.
+    The hyphen can play tricks on the unwary, as it did in Chattanooga when two newspapers merged--the _News_ and the _Free Press_. Someone introduced a hyphen into the merger, and the paper became _The Chattanooga News-Free Press_, which sounds as though the paper were news-free, or devoid of news. Obviously, we ask too much of a hyphen when we ask it to cast its spell over words it does not adjoin.
+  ],
+)
 
 / _*Margins.*_: Keep righthand and lefthand margins roughly the same width. Exception: If a great deal of annotating or editing is anticipated, the lefthand margin should be roomy enough to accommodate this work.
 
@@ -60,135 +65,146 @@ Exception: When they occur in dialogue, most dates and numbers are best spelled 
   "Read Chapter Twelve."
 ]
 
-/ _*Parentheses.*_: A sentence containing an expression in parentheses is punctuated outside the last mark of parenthesis exactly as if the parenthetical expression were absent. The expression within the marks is punctuated as if it stood by itself, except that the final stop is omitted unless it is a question mark or an exclamation point.
-#quotation[
-  I went to her house yesterday (my third attempt to see her), but she had left town.
+#terms.item(
+  [_*Parentheses.*_],
+  [A sentence containing an expression in parentheses is punctuated outside the last mark of parenthesis exactly as if the parenthetical expression were absent. The expression within the marks is punctuated as if it stood by itself, except that the final stop is omitted unless it is a question mark or an exclamation point.
+    #quotation(term: true)[
+      I went to her house yesterday (my third attempt to see her), but she had left town.
 
-  He declares (and why should we doubt his good faith?) that he is now certain of success.
-]
+      He declares (and why should we doubt his good faith?) that he is now certain of success.
+    ]
 
-(When a wholly detached expression or sentence is parenthesized, the final stop comes before the last mark of parenthesis.)
-
-/ _*Quotations.*_: Formal quotations cited as documentary evidence are introduced by a colon and enclosed in quotation marks.
-
-#quotation[
-  The United States Coast Pilot has this to say of the place: "Bracy Cove, 0.5 mile eastward of Bear Island, is exposed to southeast winds, has a rocky and uneven bottom, and is unfit for anchorage."
-
-  A quotation grammatically in apposition or the direct object of a verb is preceded by a comma and enclosed in quotation marks.
-  #quotation[
-    I am reminded of the advice of my neighbor, "Never worry about your heart till it stops beating."
-
-    Mark Twain says, "A classic is something that everybody wants to have read and nobody wants to read."
-  ]
-]
-
-When a quotation is followed by an attributive phrase, the comma is enclosed within the quotation marks.
-#quotation[
-  "I can't attend," she said.
-]
-Typographical usage dictates that the comma be inside the marks, though logically it often seems not to belong there.
-#quotation[
-  "The Fish," "Poetry," and "The Monkeys" are in Marianne Moore's _Selected Poems_.
-]
-
-When quotations of an entire line, or more, of either verse or prose are to be distinguished typographically from text matter, as are the quotations in this book, begin on a fresh line and indent. Quotation marks should not be used unless they appear in the original, as in dialogue.
-#quotation[
-  Wordsworth's enthusiasm for the French Revolution was at first unbounded:
-  #quotation[
-    Bliss was it in that dawn to be alive,
-
-    But to be young was very heaven!
-  ]]
-
-Quotations introduced by _that_ are indirect discourse and not enclosed in quotation marks.
-#quotation[
-  Keats declares that beauty is truth, truth beauty.
-
-  Dickinson states that a coffin is a small domain.
-]
-
-Proverbial expressions and familiar phrases of literary origin require no quotation marks.
-#quotation[
-  These are the times that try men's souls.
-
-  He lives far from the madding crowd.
-]
-
-/ _*References.*_: In scholarly work requiring exact references, abbreviate titles that occur frequently, giving the full forms in an alphabetical list at the end. As a general practice, give the references in parentheses or in footnotes, not in the body of the sentence. Omit the words _act_, _scene_, _line_, _book_, _volume_, _page_, except when referring to only one of them. Punctuate as indicated below.
-#compares(
-  left: (
-    [in the second scene of the third act],
-  ),
-  right: (
-    [in #small-upper[III]\.ii (Better still, simply insert III.ii in parentheses at the proper place in the sentence.)],
-  ),
+    (When a wholly detached expression or sentence is parenthesized, the final stop comes before the last mark of parenthesis.)
+  ],
 )
 
-After the killing of Polonius, Hamlet is placed under guard (#small-upper[IV]\.ii.14).
-#quotation[
-  2 Samuel i:17–27
+#terms.item(
+  [_*Quotations.*_],
+  [Formal quotations cited as documentary evidence are introduced by a colon and enclosed in quotation marks.
+    #quotation(term: true)[
+      The United States Coast Pilot has this to say of the place: "Bracy Cove, 0.5 mile eastward of Bear Island, is exposed to southeast winds, has a rocky and uneven bottom, and is unfit for anchorage."
 
-  Othello #small-upper[II]\.iii.264–267, #small-upper[III]\.iii.155–161.
-]
+      A quotation grammatically in apposition or the direct object of a verb is preceded by a comma and enclosed in quotation marks.
+      #quotation(term: true)[
+        I am reminded of the advice of my neighbor, "Never worry about your heart till it stops beating."
 
-/ _*Syllabication.*_: When a word must be divided at the end of a line, consult a dictionary to learn the syllables between which division should be made. The student will do well to examine the syllable division in a number of pages of any carefully printed book.
+        Mark Twain says, "A classic is something that everybody wants to have read and nobody wants to read."
+      ]
+    ]
 
-// todo 1959/1972 edition
-// / _*Syllabication.*_:
-If there is room at the end of a line for one or more syllables of a word, but not for the whole word, divide the word, unless this involves cutting off only a single letter, or cutting off only two letters of a long word. No hard and fast rule for all words can be laid down. The principles most frequently applicable are:
+    When a quotation is followed by an attributive phrase, the comma is enclosed within the quotation marks.
+    #quotation(term: true)[
+      "I can't attend," she said.
+    ]
+    Typographical usage dictates that the comma be inside the marks, though logically it often seems not to belong there.
+    #quotation(term: true)[
+      "The Fish," "Poetry," and "The Monkeys" are in Marianne Moore's _Selected Poems_.
+    ]
 
-#set enum(numbering: "(a)", indent: 1.2em, body-indent: 0.5em)
+    When quotations of an entire line, or more, of either verse or prose are to be distinguished typographically from text matter, as are the quotations in this book, begin on a fresh line and indent. Quotation marks should not be used unless they appear in the original, as in dialogue.
+    #quotation(term: true)[
+      Wordsworth's enthusiasm for the French Revolution was at first unbounded:
+      #quotation(term: true)[
+        Bliss was it in that dawn to be alive,
 
-1. Divide the word according to its formation:
-#quotation[
-  know-ledge (not knowl-edge);
-  Shake-speare (not Shakes-peare);
-  de-scribe (not des-cribe);
-  atmo-sphere (not atmos-phere);
-]
+        But to be young was very heaven!
+      ]]
 
-2. Divide on the vowel:
-#quotation[
-  edi-ble (not ed-ible);
-  propo-sition;
-  ordi-nary;
-  espe-cial;
-  reli-gious;
-  oppo-nents;
-  regu-lar;
-  classi-fi-ca-tion (three divisions allowable);
-  deco-rative;
-  presi-dent;
-]
+    Quotations introduced by _that_ are indirect discourse and not enclosed in quotation marks.
+    #quotation(term: true)[
+      Keats declares that beauty is truth, truth beauty.
 
-3. Divide between double letters, unless they come at the end of the simple form of the word:
-#quotation[
-  Apen-nines;
-  Cincin-nati;
-  refer-ring;
-  but tell-ing.
-]
+      Dickinson states that a coffin is a small domain.
+    ]
 
-4. Do not divide before fi nal _`-ed`_ if the e is silent:
-#quotation[
-  treat-ed (but not roam-ed or nam-ed).
-]
+    Proverbial expressions and familiar phrases of literary origin require no quotation marks.
+    #quotation(term: true)[
+      These are the times that try men's souls.
 
-The treatment of consonants in combination is best shown from examples:
-#quotation[
-  for-tune;
-  pic-tme;
-  sin-gle;
-  presump-tuous;
-  illus-tration;
-  sub-stan-tial (either division);
-  indus-try;
-  instruc-tion;
-  sug-ges-tion;
-  incen-diary.
-]
+      He lives far from the madding crowd.
+    ]
+  ],
+)
 
-The student will do well to examine the syllable-division in a number of pages of any carefully printed book. When in doubt, consult a dictionary.
+#terms.item(
+  [_*References.*_],
+  [In scholarly work requiring exact references, abbreviate titles that occur frequently, giving the full forms in an alphabetical list at the end. As a general practice, give the references in parentheses or in footnotes, not in the body of the sentence. Omit the words _act_, _scene_, _line_, _book_, _volume_, _page_, except when referring to only one of them. Punctuate as indicated below.
+    #compares(
+      left: (
+        [in the second scene of the third act],
+      ),
+      right: (
+        [in #small-upper[III]\.ii (Better still, simply insert III.ii in parentheses at the proper place in the sentence.)],
+      ),
+    )
+
+    After the killing of Polonius, Hamlet is placed under guard (#small-upper[IV]\.ii.14).
+    #quotation(term: true)[
+      2 Samuel i:17–27
+
+      Othello #small-upper[II]\.iii.264–267, #small-upper[III]\.iii.155–161.
+    ]
+  ],
+)
+
+#terms.item(
+  [_*Syllabication.*_],
+  [When a word must be divided at the end of a line, consult a dictionary to learn the syllables between which division should be made. The student will do well to examine the syllable division in a number of pages of any carefully printed book.
+
+    // todo 1959/1972 edition
+    // / _*Syllabication.*_:
+    If there is room at the end of a line for one or more syllables of a word, but not for the whole word, divide the word, unless this involves cutting off only a single letter, or cutting off only two letters of a long word. No hard and fast rule for all words can be laid down. The principles most frequently applicable are:
+
+    #set enum(numbering: "(a)", indent: 1.2em, body-indent: 0.5em)
+    1. Divide the word according to its formation:
+      #quotation(term: true)[
+        know-ledge (not knowl-edge);
+        Shake-speare (not Shakes-peare);
+        de-scribe (not des-cribe);
+        atmo-sphere (not atmos-phere);
+      ]
+    2. Divide on the vowel:
+      #quotation(term: true)[
+        edi-ble (not ed-ible);
+        propo-sition;
+        ordi-nary;
+        espe-cial;
+        reli-gious;
+        oppo-nents;
+        regu-lar;
+        classi-fi-ca-tion (three divisions allowable);
+        deco-rative;
+        presi-dent;
+      ]
+    3. Divide between double letters, unless they come at the end of the simple form of the word:
+      #quotation(term: true)[
+        Apen-nines;
+        Cincin-nati;
+        refer-ring;
+        but tell-ing.
+      ]
+    4. Do not divide before fi nal _`-ed`_ if the e is silent:
+      #quotation(term: true)[
+        treat-ed (but not roam-ed or nam-ed).
+      ]
+
+    The treatment of consonants in combination is best shown from examples:
+    #quotation(term: true)[
+      for-tune;
+      pic-tme;
+      sin-gle;
+      presump-tuous;
+      illus-tration;
+      sub-stan-tial (either division);
+      indus-try;
+      instruc-tion;
+      sug-ges-tion;
+      incen-diary.
+    ]
+
+    The student will do well to examine the syllable-division in a number of pages of any carefully printed book. When in doubt, consult a dictionary.
+  ],
+)
 
 / _*Titles.*_: For the titles of literary works, scholarly usage prefers italics with capitalized initials. The usage of editors and publishers varies, some using italics with capitalized initials, others using Roman with capitalized initials and with or without quotation marks. Use italics (indicated in manuscript by underscoring) except in writing for a periodical that follows a different practice. Omit initial A or _The_ from titles when you place the possessive before them.
 #quotation[
