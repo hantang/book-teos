@@ -18,7 +18,6 @@ The shape of our language is not rigid; in questions of usage we have no lawgive
 / _*Alternate. Alternative.*_: The words are not always interchangeable as nouns or adjectives. The first means every other one in a series; the second, one of two possibilities. As the other one of a series of two, an alternate may stand for "a substitute," but an _alternative_, although used in a similar sense, connotes a matter of choice that is never present with _alternate_.
 #quotation[
   As the flooded road left them no alternative, they took the alternate route.
-
 ]
 
 / _*Among. Between.*_: When more than two things or persons are involved, among is usually called for:"The money was divided among the four players." When, however, more than two are involved but each is considered individually, between is preferred: "an agreement between the six heirs."
@@ -46,7 +45,6 @@ The shape of our language is not rigid; in questions of usage we have no lawgive
 )
 In the second example, the word _anticipated_ is ambiguous.
 It could mean simply that the brother believed the upturn would occur, or it could mean that he acted in advance of the expected upturn--by buying stock, perhaps.
-
 
 / _*Anybody.*_: In the sense of "any person," not to be written as two words. _Any body_ means "any corpse," or "any human form," or "any group." The rule holds equally for _everybody_, _nobody_, and _somebody_.
 
@@ -172,7 +170,6 @@ Particularly awkward is one _but_ closely following another, thus making a contr
 When _considered_ means "examined" or "discussed," it is followed by _as_:
 #quotation[
   The lecturer considered Eisenhower first as soldier and second as administrator.
-
 ]
 
 / _*Contact.*_: As a transitive verb, the word is vague and self-important. Do not _contact_ people; get in touch with them, look them up, phone them, find them, or meet them.
@@ -211,7 +208,8 @@ When _considered_ means "examined" or "discussed," it is followed by _as_:
 
 / _*Disinterested.*_: Means "impartial." Do not confuse it with _uninterested_, which means "not interested in."
 #quotation[
-  Let a disinterested person judge our dispute. (an impartial person)\
+  Let a disinterested person judge our dispute. (an impartial person)
+
   This man is obviously uninterested in our dispute. (couldn't care less)
 ]
 
@@ -334,7 +332,6 @@ As a verb, in the sense of "offer as a special attraction," it is to be avoided.
 / _*Gratuitous.*_: Means "unearned," or "unwarranted."
 #quotation[
   The insult seemed gratuitous. (undeserved)
-
 ]
 
 / _*He is a man who.*_: A common type of redundant expression; see Rule #link(<rule-17>)[17].
@@ -396,7 +393,6 @@ When _however_ comes first, it means "in whatever way" or "to whatever extent."
 / _*Inside of. Inside.*_: The of following _inside_ is correct in the adverbial meaning "in less than." In other meanings, _of_ is unnecessary.
 #quotation[
   Inside of five minutes I'll be inside the bank.
-
 ]
 
 / _*Insightful.*_: The word is a suspicious overstatement for "perceptive." If it is to be used at all, it should be used for instances of remarkably penetrating vision. Usually, it crops up merely to inflate the commonplace.
@@ -938,22 +934,18 @@ In the lefthand example above, _this_ does not immediately make clear what the f
 Its use as a virtual equivalent of _although_ is allowable in sentences where this leads to no ambiguity or absurdity.
 #quotation[
   While I admire his energy, I wish it were employed in a better cause.
-
 ]
 This is entirely correct, as shown by the paraphrase
 #quotation[
   I admire his energy; at the same time, I wish it were employed in a better cause.
-
 ]
 Compare:
 #quotation[
   While the temperature reaches 90 or 95 degrees in the daytime, the nights are often chilly.
-
 ]
 The paraphrase shows why the use of _while_ is incorrect:
 #quotation[
   The temperature reaches 90 or 95 degrees in the daytime; at the same time the nights are often chilly.
-
 ]
 
 In general, the writer will do well to use while only with strict literalness, in the sense of "during the time that."
@@ -991,10 +983,8 @@ The adjective _worthwhile_ (one word) is acceptable but emaciated. Use a stronge
 In narrative writing, always indicate the transition from the general to the particular--that is, from sentences that merely state a general habit to those that express the action of a specific day or period. Failure to indicate the change will cause confusion.
 #quotation[
   Townsend would get up early and prepare his own breakfast. If the day was cold, he filled the stove and had a warm fire burning before he left the house. On his way out to the garage, he noticed that there were footprints in the new-fallen snow on the porch.
-
 ]
 The reader is lost, having received no signal that Townsend has changed from a mere man of habit to a man who has seen a particular thing on a particular day.
 #quotation[
   Townsend would get up early and prepare his own breakfast. If the day was cold, he filled the stove and had a warm fire burning before he left the house. One morning in January, on his way out to the garage, he noticed footprints in the new-fallen snow on the porch.
-
 ]

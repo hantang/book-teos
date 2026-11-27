@@ -46,22 +46,17 @@ In general, remember that paragraphing calls for a good eye as well as a logical
 
 == 14. Use the active voice. <rule-14> 
 
-
-
 The active voice is usually more direct and vigorous than the passive:
 #quotation[
   I shall always remember my first visit to Boston.
-
 ]
 This is much better than
 #quotation[
   My first visit to Boston will always be remembered by me.
-
 ]
 The latter sentence is less direct, less bold, and less concise. If the writer tries to make it more concise by omitting "by me,"
 #quotation[
   My first visit to Boston will always be remembered,
-
 ]
 it becomes indefinite: is it the writer or some undisclosed person or the world at large that will always remember this visit?
 
@@ -90,8 +85,6 @@ The habitual use of the active voice, however, makes for forcible writing. This 
 )
 
 Note, in the examples above, that when a sentence is made stronger, it usually becomes shorter. Thus, brevity is a by-product of vigor.
-
-
 
 == 15. Put statements in positive form. <rule-15>
 
@@ -140,7 +133,6 @@ Placing negative and positive in opposition makes for a stronger structure.
 Negative words other than not are usually strong.
 #quotation[
   Her loveliness I never knew / Until she smiled on me.
-
 ]
 
 Statements qualified with unnecessary auxiliaries or conditionals sound irresolute.
@@ -282,14 +274,11 @@ A common way to fall into wordiness is to present a single complex idea, step by
 
 == 18. Avoid a succession of loose sentences. <rule-18>
 
-
-
 This rule refers especially to loose sentences of a particular type: those consisting of two clauses, the second introduced by a conjunction or relative. A writer may err by making sentences too compact and periodic. An occasional loose sentence prevents the style from becoming too formal and gives the reader a certain relief. Consequently, loose sentences are common in easy, unstudied writing. The danger is that there may be too many of them.
 
 An unskilled writer will sometimes construct a whole paragraph of sentences of this kind, using as connectives _and_, _but_, and, less frequently, _who_, _which_, _when_, _where_, and _while_, these last in nonrestrictive senses. (See Rule #link(<rule-03>)[3].)
 #quotation[
   The third concert of the subscription series was given last evening, and a large audience was in attendance. Mr. Edward Appleton was the soloist, and the Boston Symphony Orchestra furnished the instrumental music. The former showed himself to be an artist of the first rank, while the latter proved itself fully deserving of its high reputation. The interest aroused by the series has been very gratifying to the Committee, and it is planned to give a similar series annually hereafter. The fourth concert will be given on Tuesday, May 10, when an equally attractive program will be presented.
-
 ]
 
 Apart from its triteness and emptiness, the paragraph above is bad because of the structure of its sentences, with their mechanical symmetry and singsong. Compare these sentences from the chapter "What I Believe" in E. M. Forster's _Two Cheers for Democracy_:
@@ -325,7 +314,6 @@ The unskilled writer often violates this principle, mistakenly believing in the 
 )
 
 The lefthand version gives the impression that the writer is undecided or timid, apparently unable or afraid to choose one form of expression and hold to it. The righthand version shows that the writer has at least made a choice and abided by it.<para:expression>
-
 
 By this principle, an article or a preposition applying to all the members of a series must either be used only before the first term or else be repeated before each term.
 #compares(
@@ -415,13 +403,11 @@ The relative pronoun should come, in most instances, immediately after its antec
 If the antecedent consists of a group of words, the relative comes at the end of the group, unless this would cause ambiguity.
 #quotation[
   The Superintendent of the Chicago Division, who
-
 ]
 
 No ambiguity results from the above. But
 #quotation[
   A proposal to amend the Sherman Act, which has been variously judged
-
 ]
 leaves the reader wondering whether it is the proposal or the Act that has been variously judged. The relative clause must be moved forward, to read, "A proposal, which has been variously judged, to amend the Sherman Act...." Similarly
 #compares(
@@ -433,11 +419,9 @@ leaves the reader wondering whether it is the proposal or the Act that has been 
   ),
 )
 
-
 A noun in apposition may come between antecedent and relative, because in such a combination no real ambiguity can arise.
 #quotation[
   The Duke of York, his brother, who was regarded with hostility by the Whigs
-
 ]
 
 Modifiers should come, if possible, next to the words they modify. If several expressions modify the same word, they should be arranged so that no wrong relation is suggested.
@@ -462,13 +446,11 @@ Note, in the last lefthand example, how swiftly meaning departs when words are w
 In summarizing the action of a drama, use the present tense. In summarizing a poem, story, or novel, also use the present, though you may use the past if it seems more natural to do so. If the summary is in the present tense, antecedent action should be expressed by the perfect; if in the past, by the past perfect.
 #quotation[
   Chance prevents Friar John from delivering Friar Lawrence's letter to Romeo. Meanwhile, owing to her father's arbitrary change of the day set for her wedding, Juliet has been compelled to drink the potion on Tuesday night, with the result that Balthasar informs Romeo of her supposed death before Friar Lawrence learns of the nondelivery of the letter.
-
 ]
 
 But whichever tense is used in the summary, a past tense in indirect discourse or in indirect question remains unchanged.
 #quotation[
   The Friar confesses that it was he who married them.
-
 ]
 
 Apart from the exceptions noted, the writer should use the same tense throughout. Shifting from one tense to another gives the appearance of uncertainty and irresolution.
@@ -511,12 +493,10 @@ The other prominent position in the sentence is the beginning. Any element in th
 A subject coming first in its sentence may be emphatic, but hardly by its position alone. In the sentence
 #quotation[
   Great kings worshiped at his shrine
-
 ]
 the emphasis upon kings arises largely from its meaning and from the context. To receive special emphasis, the subject of a sentence must take the position of the predicate.
 #quotation[
   Through the middle of the valley flowed a winding stream.
-
 ]
 
 The principle that the proper place for what is to be made most prominent is the end applies equally to the words of a sentence, to the sentences of a paragraph, and to the paragraphs of a composition.

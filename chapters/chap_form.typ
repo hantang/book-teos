@@ -85,12 +85,10 @@ Exception: When they occur in dialogue, most dates and numbers are best spelled 
 When a quotation is followed by an attributive phrase, the comma is enclosed within the quotation marks.
 #quotation[
   "I can't attend," she said.
-
 ]
 Typographical usage dictates that the comma be inside the marks, though logically it often seems not to belong there.
 #quotation[
   "The Fish," "Poetry," and "The Monkeys" are in Marianne Moore's _Selected Poems_.
-
 ]
 
 When quotations of an entire line, or more, of either verse or prose are to be distinguished typographically from text matter, as are the quotations in this book, begin on a fresh line and indent. Quotation marks should not be used unless they appear in the original, as in dialogue.
@@ -147,7 +145,6 @@ If there is room at the end of a line for one or more syllables of a word, but n
   Shake-speare (not Shakes-peare);
   de-scribe (not des-cribe);
   atmo-sphere (not atmos-phere);
-
 ]
 
 2. Divide on the vowel:
@@ -162,7 +159,6 @@ If there is room at the end of a line for one or more syllables of a word, but n
   classi-fi-ca-tion (three divisions allowable);
   deco-rative;
   presi-dent;
-
 ]
 
 3. Divide between double letters, unless they come at the end of the simple form of the word:
@@ -171,16 +167,14 @@ If there is room at the end of a line for one or more syllables of a word, but n
   Cincin-nati;
   refer-ring;
   but tell-ing.
-
 ]
 
 4. Do not divide before fi nal _`-ed`_ if the e is silent:
 #quotation[
   treat-ed (but not roam-ed or nam-ed).
-
 ]
 
-The treatment of consonants in combination is best shown from examples:\
+The treatment of consonants in combination is best shown from examples:
 #quotation[
   for-tune;
   pic-tme;
@@ -192,7 +186,6 @@ The treatment of consonants in combination is best shown from examples:\
   instruc-tion;
   sug-ges-tion;
   incen-diary.
-
 ]
 
 The student will do well to examine the syllable-division in a number of pages of any carefully printed book. When in doubt, consult a dictionary.

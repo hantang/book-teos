@@ -24,7 +24,6 @@ The reader will soon discover that these rules and principles are in the form of
 He was a memorable man, friendly and funny. Under the remembered sting of his kindly lash, I have been trying to omit needless words since 1919, and although there are still many words that cry for omission and the huge task will never be accomplished, it is exciting to me to reread the masterly Strunkian elaboration of this noble theme. It goes:
 #quotation[
   Vigorous writing is concise. A sentence should contain no unnecessary words, a paragraph no unnecessary sentences, for the same reason that a drawing should have no unnecessary lines and a machine no unnecessary parts. This requires not that the writer make all sentences short or avoid all detail and treat subjects only in outline, but that every word tell.
-
 ]
 
 There you have a short, valuable essay on the nature and beauty of brevity--fifty-nine words that could change the world. Having recovered from his adventure in prolixity (fifty-nine words were a lot of words in the tight world of William Strunk Jr.), the professor proceeds to give a few quick lessons in pruning. Students learn to cut the deadwood from "this is a subject that," reducing it to "this subject," a saving of three words. They learn to trim "used for fuel purposes" down to "used for fuel." They learn that they are being chatterboxes when they say "the question as to whether" and that they should just say "whether"--a saving of four words out of a possible five.

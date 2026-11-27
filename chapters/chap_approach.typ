@@ -25,7 +25,6 @@ It seems unlikely that Thomas Paine could have made his sentiment stick if he ha
 Here is another sentence, this one by a later Tom. It is not a famous sentence, although its author (Thomas Wolfe) is well known. "Quick are the mouths of earth, and quick the teeth that fed upon this loveliness." The sentence would not take a prize for clarity, and rhetorically it is at the opposite pole from "These are the times." Try it in a different form, without the inversions:
 #quotation[
   The mouths of earth are quick, and the teeth that fed upon this loveliness are quick, too.
-
 ]
 The author's meaning is still intact, but not his overpowering emotion. What was poetical and sensuous has become prosy and wooden; instead of the secret sounds of beauty, we are left with the simple crunch of mastication. (Whether Mr. Wolfe was guilty of overwriting is, of course, another question--one that is not pertinent here.)
 
@@ -90,7 +89,6 @@ Write with nouns and verbs, not with adjectives and adverbs. The adjective hasn'
   Down the rushy glen,\
   We daren't go a-hunting\
   For fear of little men...
-
 ]
 The nouns _mountain_ and _glen_ are accurate enough, but had the mountain not become airy, the glen rushy, William Allingham might never have _got_ off the ground with his poem. In general, however, it is nouns and verbs, not their assistants, that give good writing its toughness and color.
 
@@ -119,12 +117,10 @@ The volume of writing is enormous, these days, and much of it has a sort of wind
 The breezy style is often the work of an egocentric, the person who imagines that everything that comes to mind is of general interest and that uninhibited prose creates high spirits and carries the day. Open any alumni magazine, turn to the class notes, and you are quite likely to encounter old Spontaneous Me at work--an aging collegian who writes something like this:
 #quotation[
   Well, guys, here I am again dishing the dirt about your disorderly classmates, after pa\$\$ing a weekend in the Big Apple trying to catch the Columbia hoops tilt and then a cab-ride from hell through the West Side casbah. And speaking of news, howzabout tossing a few primo items this way?
-
 ]
 This is an extreme example, but the same wind blows, at lesser velocities, across vast expanses of journalistic prose. The author in this case has managed in two sentences to commit most of the unpardonable sins: he obviously has nothing to say, he is showing off and directing the attention of the reader to himself, he is using slang with neither provocation nor ingenuity, he adopts a patronizing air by throwing in the word _primo_, he is humorless (though full of fun), dull, and empty. He has not done his work. Compare his opening remarks with the following--a plunge directly into the news:
 #quotation[
   Clyde Crawford, who stroked the varsity shell in 1958, is swinging an oar again after a lapse of forty years. Clyde resigned last spring as executive sales manager of the Indiana Flotex Company and is now a gondolier in Venice.
-
 ]
 This, although conventional, is compact, informative, unpretentious. The writer has dug up an item of news and presented it in a straightforward manner. What the first writer tried to accomplish by cutting rhetorical capers and by breeziness, the second writer managed to achieve by good reporting, by keeping a tight rein on his material, and by staying out of the act.
 
@@ -225,8 +221,6 @@ Unless there is a good reason for its being there, do not inject opinion into a 
 
 == 18. Use figures of speech sparingly. <reminder-18>
 
-
-
 The simile is a common device and a useful one, but similes coming in rapid fire, one right on top of another, are more distracting than illuminating. Readers need time to catch their breath; they can't be expected to compare everything with something else, and no relief in sight.
 
 When you use metaphor, do not mix it up. That is, don't start by calling something a swordfish and end by calling it an hourglass.
@@ -240,8 +234,6 @@ Many shortcuts are self-defeating; they waste the reader's time instead of conse
 == 20. Avoid foreign languages. <reminder-20>
 
 The writer will occasionally find it convenient or necessary to borrow from other languages. Some writers, however, from sheer exuberance or a desire to show off, sprinkle their work liberally with foreign expressions, with no regard for the reader's comfort. It is a bad habit. Write in English.
-
-
 
 == 21. Prefer the standard to the offbeat. <reminder-21>
 

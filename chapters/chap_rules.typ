@@ -1,4 +1,4 @@
-#import "../components.typ": compares, quotation, small-upper, index-start, index-end, index
+#import "../components.typ": compares, index, index-end, index-start, quotation, small-upper
 
 = Elementary Rules of Usage <chap:rules>
 
@@ -30,7 +30,6 @@ The pronominal possessives _hers_, _its_, _theirs_, _yours_, and _ours_ have no 
 A common error is to write _it's_ for _its_, or vice versa. The first is a contraction, meaning "it is." The second is a possessive.
 #quotation[
   It's a wise dog that scratches its own fleas.
-
 ]
 
 == 2. In a series of three or more terms with a single conjunction, use a comma after each term except the last. <rule-02>
@@ -58,18 +57,15 @@ In the names of business firms the last comma is usually omitted. Follow the usa
 // todo
 #quotation[
   The best way to see a country, unless you are pressed for time, is to travel on foot.
-
 ]
 
-This rule is difficult to apply; it is frequently hard to decide whether a single word, such as _however_, or a brief phrase is or is not parenthetic. If the interruption to the flow of the sentence is but slight, the commas may be safely omitted. But whether the interruption is slight or considerable, never omit one comma and leave the other. There is no defense for such punctuation as 
+This rule is difficult to apply; it is frequently hard to decide whether a single word, such as _however_, or a brief phrase is or is not parenthetic. If the interruption to the flow of the sentence is but slight, the commas may be safely omitted. But whether the interruption is slight or considerable, never omit one comma and leave the other. There is no defense for such punctuation as
 #quotation[
   Marjorie's husband, Colonel Nelson paid us a visit yesterday.
-
 ]
 or
 #quotation[
   My brother you will be pleased to hear, is now in perfect health.
-
 ]
 
 Dates usually contain parenthetic words or figures. Punctuate as follows:
@@ -84,7 +80,6 @@ Dates usually contain parenthetic words or figures. Punctuate as follows:
 Note that it is customary to omit the comma in
 #quotation[
   6 April 1988
-
 ]
 
 The last form is an excellent way to write a date; the figures are separated by a word and are, for that reason, quickly grasped.
@@ -121,7 +116,6 @@ No comma, however, should separate a noun from a restrictive term of identificat
 Although _Junior_, with its abbreviation _Jr._, has commonly been regarded as parenthetic, logic suggests that it is, in fact, restrictive and therefore not in need of a comma.
 #quotation[
   James Wright Jr.
-
 ]
 
 Nonrestrictive relative clauses are parenthetic, as are similar clauses introduced by conjunctions indicating time or place. Commas are therefore needed. A nonrestrictive clause is one that does not serve to identify or define the antecedent noun.
@@ -132,7 +126,6 @@ Nonrestrictive relative clauses are parenthetic, as are similar clauses introduc
 
   Nether Stowey, where Coleridge wrote _The Rime of the Ancient Mariner_, is a few miles from Bridgewater.
 ]
-
 
 In these sentences, the clauses introduced by _which_, _when_, and _where_ are nonrestrictive; they do not limit or define, they merely add something. In the first example, the clause introduced by _which_ does not serve to tell which of several possible audiences is meant; the reader presumably knows that already. The clause adds, parenthetically, a statement supplementing that in the main clause. Each of the three sentences is a combination of two statements that might have been made independently.
 #quotation[
@@ -146,8 +139,7 @@ In these sentences, the clauses introduced by _which_, _when_, and _where_ are n
 Restrictive clauses, by contrast, are not parenthetic and are not set off by commas. Thus,
 #quotation[
   People who live in glass houses shouldn't throw stones.
-
-]\
+]
 Here the clause introduced by who does serve to tell which people are meant; the sentence, unlike the sentences above, cannot be split into two independent statements. The same principle of comma use applies to participial phrases and to appositives.
 #quotation[
   People sitting in the rear couldn't hear, (_restrictive_)
@@ -163,8 +155,6 @@ When the main clause of a sentence is preceded by a phrase or a subordinate clau
 
 Partly by hard fighting, partly by diplomatic skill, they enlarged their dominions to the east and rose to royal rank with the possession of Sicily.
 
-
-
 == 4. Place a comma before a conjunction introducing an independent clause. <rule-04>
 
 #quote[
@@ -178,7 +168,6 @@ Two-part sentences of which the second member is introduced by _as_ (in the sens
 If a dependent clause, or an introductory phrase requiring to be set off by a comma, precedes the second independent clause, no comma is needed after the conjunction.
 #quotation[
   The situation is perilous, but if we are prepared to act promptly, there is still one chance of escape.
-
 ]
 
 When the subject is the same for both clauses and is expressed only once, a comma is useful if the connective is _but_. When the connective is _and_, the comma should be omitted if the relation between the two statements is close or immediate.
@@ -190,7 +179,7 @@ When the subject is the same for both clauses and is expressed only once, a comm
 
 == 5. Do not join independent clauses with a comma. <rule-05>
 
-If two or more clauses grammatically complete and not joined by a conjunction are to form a single compound sentence, the proper mark of punctuation is a semicolon. 
+If two or more clauses grammatically complete and not joined by a conjunction are to form a single compound sentence, the proper mark of punctuation is a semicolon.
 #quotation[
   Mary Shelley's works are entertaining; they are full of engaging ideas.
 
@@ -216,7 +205,6 @@ A comparison of the three forms given above will show clearly the advantage of t
 Note that if the second clause is preceded by an adverb, such as _accordingly_, _besides_, _then_, _therefore_, or _thus_, and not by a conjunction, the semicolon is still required.
 #quotation[
   I had never been in the place before; besides, it was dark as a tomb.
-
 ]
 
 An exception to the semicolon rule is worth noting here. A comma is preferable when the clauses are very short and alike in form, or when the tone of the sentence is easy and conversational.
@@ -233,15 +221,15 @@ An exception to the semicolon rule is worth noting here. A comma is preferable w
 == 6. Do not break sentences in two. <rule-06>
 
 In other words, do not use periods for commas.
-I met them on a Cunard liner many years ago. Coming home from Liverpool to New York.\
-She was an interesting talker. A woman who had traveled all over the world and lived in half a dozen countries.\
+I met them on a Cunard liner many years ago. Coming home from Liverpool to New York.
+
+She was an interesting talker. A woman who had traveled all over the world and lived in half a dozen countries.
 
 In both these examples, the first period should be replaced by a comma and the following word begun with a small letter.
 
 It is permissible to make an emphatic word or expression serve the purpose of a sentence and to punctuate it accordingly:
 #quotation[
   Again and again he called out. No reply.
-
 ]
 
 The writer must, however, be certain that the emphasis is warranted, lest a clipped sentence seem merely a blunder in syntax or in punctuation. Generally speaking, the place for broken sentences is in dialogue, when a character happens to speak in a clipped or fragmentary way.
@@ -267,13 +255,11 @@ A colon tells the reader that what follows is closely related to the preceding c
 Join two independent clauses with a colon if the second interprets or amplifies the first.
 #quotation[
   But even so, there was a directness and dispatch about animal burial: there was no stopover in the undertaker's foul parlor, no wreath or spray.
-
 ]
 
 A colon may introduce a quotation that supports or contributes to the preceding clause.
 #quotation[
   The squalor of the streets reminded her of a line from Oscar Wilde: "We are all in the gutter, but some of us are looking at the stars."
-
 ]
 
 The colon also has certain functions of form: to follow the salutation of a formal letter, to separate hour from minute in a notation of time, and to separate the title of a work from its subtitle or a Bible chapter from a verse.
@@ -312,11 +298,7 @@ Use a dash only when a more common mark of punctuation seems inadequate.
   ),
 )
 
-
-
 == 9. The number of the subject determines the number of the verb. <rule-09>
-
-
 
 Words that intervene between subject and verb do not affect the number of the verb.
 #compares(
@@ -361,13 +343,11 @@ With _none_, use the singular verb when the word means "no one" or "not one."
 A plural verb is commonly used when _none_ suggests more than one thing or person.
 #quotation[
   None are so fallible as those who are sure they're right.
-
 ]
 
 A compound subject formed of two or more nouns joined by _and_ almost always requires a plural verb.
 #quotation[
   The walrus and the carpenter were walking close at hand.
-
 ]
 
 But certain compounds, often clichés, are so inseparable they are considered a unit and so take a singular verb, as do compound subjects qualified by _each_ or _every_.
@@ -384,7 +364,6 @@ But certain compounds, often clichés, are so inseparable they are considered a 
 A singular subject remains singular even if other nouns are connected to it by _with_, _as well as_, _in addition to_, _except_, _together with_, and _no less than_.
 #quotation[
   His speech as well as his manner is objectionable.
-
 ]
 
 A linking verb agrees with the number of its subject.
@@ -403,12 +382,9 @@ Some nouns that appear to be plural are usually construed as singular and given 
 But
 #quotation[
   The general's quarters are across the river.
-
 ]
 
 In these cases the writer must simply learn the idioms. The contents of a book is singular. The contents of a jar may be either singular or plural, depending on what's in the jar--jam or marbles.
-
-
 
 == 10. Use the proper case of pronoun. <rule-10>
 
@@ -439,11 +415,9 @@ In the last example, whoever is the subject of _looks idle_; the object of the p
   ),
 )
 
-
 A pronoun in a comparison is nominative if it is the subject of a stated or understood verb.
 #quotation[
   Sandy writes better than I. (Than I write.)
-
 ]
 In general, avoid "understood" verbs by supplying them.
 #compares(
@@ -486,17 +460,14 @@ Use the simple personal pronoun as a subject.
 The possessive case of pronouns is used to show ownership. It has two forms: the adjectival modifier , _your_ hat, and the noun form, a hat of _yours_.
 #quotation[
   The dog has buried one of your gloves and one of mine in the flower bed.
-
 ]
 Gerunds usually require the possessive case.
 #quotation[
   Mother objected to our driving on the icy roads.
-
 ]
 A present participle as a verbal, on the other hand, takes the objective case.
 #quotation[
   They heard him singing in the shower.
-
 ]
 The difference between a verbal participle and a gerund is not always obvious, but note what is really said in each of the following.
 #quotation[
@@ -508,8 +479,6 @@ In the first sentence, the queried objection is to me, as opposed to other membe
 
 == 11. A participial phrase at the beginning of a sentence must refer to the grammatical subject. <rule-11>
 
-
-
 #quote[
   Walking slowly down the road, he saw a woman accompanied by two children.
 ]
@@ -517,7 +486,6 @@ In the first sentence, the queried objection is to me, as opposed to other membe
 The word _walking_ refers to the subject of the sentence, not to the woman. To make it refer to the woman, the writer must recast the sentence.
 #quotation[
   He saw a woman, accompanied by two children, walking slowly down the road.
-
 ]
 
 Participial phrases preceded by a conjunction or by a preposition, nouns in apposition, adjectives, and adjective phrases come under the same rule if they begin the sentence.

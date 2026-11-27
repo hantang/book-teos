@@ -25,15 +25,15 @@
       [
         ‘God save thee, ancyent Marinere!\
         ‘From the fiends that plague thee thus--\ \
-        Lyrical Ballads, 1798.
+        #align(right)[Lyrical Ballads, 1798.]
       ],
     ),
     right: (
       [
         ‘God save thee, ancient Mariner!\
         From the fiends, that plague thee thus!--\ \
-        Lyrical Ballads, 1800.
-      ],
+        #align(right)[Lyrical Ballads, 1800.]
+        ],
     ),
   )
 
