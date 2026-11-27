@@ -1,0 +1,12 @@
+= A Note on This Book
+
+#align(center)[
+  *by E. B. White*
+]
+#v(1em)
+
+In the summer of 1957, I wrote a piece for _The New Yorker_ about a textbook I had used when I was a student at Cornell. The book dealt with usage and style; the author was William Strunk, Jr., who had been my friend and teacher. When this piece of mine appeared in print, the editors of The Macmillan Company got hold of the textbook and arranged to reissue it, using my article as an introduction. They asked me to make revisions in the text and write a chapter on stv'le, and I have done both things.
+
+Professor Strunk was a positive man. His book contained rules of grammar phrased as direct orders. In the main I have not attempted to soften his commands, or modify his pronouncements, or delete the special objects of his scorn. I have tried, instead, to preserve the flavor of his discontent, while slightly enlarging the scope of the discussion. I did omit one intricate rule of composition--one that I suspected the author might have cut had he been alive today. In its place appears Rule #link(<rule-08>)[8], a substitution I thought proper and for which the reader must not hold Professor Strunk responsible. Here and there in the book, minor alterations have been made; a few outdated references have been dropped, a few fresh examples added. Mr. Strunk had once done some revising of his text, for subsequent editions; some of his revisions are retained here, others are not.
+
+_The Elements of Style_, as originally conceived, was not an attempt to survey the whole field. In an introduction to his first edition, the author stated that he intended merely to give in brief space the principal requirements of plain English style. He proposed, he said, to concentrate on fundamentals: the rules of usage and principles of composition most commonly violated. Essentially, his statement of purpose and scope remains valid for this new edition. The final chapter of the original book was about spelling. That chapter has been discarded. In its place is the one I have contributed. #link(<chap:approach>)[Chapter V], called "An Approach to Style." Professor Strunk, it must be clearly understood, had no part in this escapade, and I have no way of knowing whether he would approve. These are strictly my own prejudices, my notions of error, my articles of faith. The chapter is addressed particularly to those who feel that English prose composition is not only a necessary skill but a sensible pursuit as well--a way to spend one's days. I think Professor Strunk would not object to that.

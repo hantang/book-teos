@@ -1,0 +1,177 @@
+#import "config.typ": extra-font
+// ==========================================
+// 1. Quote Style (Internal)
+// ==========================================
+
+#let quote-style(body, inset: 0.5em) = {
+  set par(
+    spacing: 0.5em,
+    leading: 0.3em,
+  )
+  set text(
+    font: extra-font,
+    size: 0.85em,
+    fill: gray.darken(60%),
+  )
+
+  pad(left: inset, right: inset)[
+    #body
+  ]
+}
+
+// ==========================================
+// 2. Quotation
+// ==========================================
+
+#let quotation(body, inset: 0.5em, above: 0.5em, below: 0.5em) = {
+  box(
+    inset: inset, // (x: inset, y: 0.3em),
+    // fill: luma(245),
+    // radius: 2pt,
+    block(
+      width: 100%,
+      above: above,
+      below: below,
+      breakable: false,
+    )[
+      #quote-style(body, inset: inset)
+    ],
+  )
+}
+
+// ==========================================
+// 3. Two-Column Comparison
+// ==========================================
+
+#let compares(
+  left: (),
+  right: (),
+  header: ([], []),
+  show-header: true,
+  gutter: 12pt,
+  row-gutter: 8pt,
+  inset: 1em,
+) = {
+  assert(
+    type(left) == array and type(right) == array,
+    message: "left and right must be arrays.",
+  )
+  assert(
+    left.len() == right.len(),
+    message: "The number of rows does not match!",
+  )
+
+  let make-cell(body, indent: true) = {
+    quote-style(
+      if indent {
+        // par()[#body]
+        body + parbreak()
+      } else {
+        body
+      },
+      inset: inset,
+    )
+  }
+
+  let cells = left
+    .zip(right)
+    .map(pair => (
+      make-cell(pair.at(0)),
+      make-cell(pair.at(1)),
+    ))
+    .flatten()
+
+  if show-header {
+    cells = (
+      align(center)[#make-cell(strong(header.at(0)), indent: false)],
+      align(center)[#make-cell(strong(header.at(1)), indent: false)],
+      ..cells,
+    )
+  }
+
+  box(grid(
+    columns: (1fr, 1fr),
+    column-gutter: gutter,
+    row-gutter: row-gutter,
+    ..cells,
+  ))
+}
+
+#let vocabulary(
+  body,
+  cols: 3,
+  gutter: 1.5em,
+  row-gutter: 0.4em,
+  inset: 2.5em,
+  stroke: none,
+) = {
+  let is-blank(c) = {
+    if c == [ ] or c.func() == [ ].func() {
+      true
+    } else if c.func() == parbreak {
+      true
+    } else if c.func() == text {
+      c.text.trim() == ""
+    } else if c.func() == sequence {
+      c.children.all(is-blank)
+    } else {
+      false
+    }
+  }
+  let words = body.children.filter(c => not is-blank(c))
+  let rows = calc.ceil(words.len() / cols)
+
+  pad(left: inset, right: inset)[#table(
+    columns: (1fr,) * cols,
+    inset: 0pt,
+    stroke: stroke,
+    column-gutter: gutter,
+    row-gutter: row-gutter,
+
+    ..range(rows)
+      .map(i => range(cols).map(j => {
+        let index = j * rows + i
+
+        if index < words.len() {
+          words.at(index)
+        } else {
+          []
+        }
+      }))
+      .flatten(),
+  )]
+}
+
+#let small-upper(txt, size: 0.85em) = text(size: size, upper(txt))
+
+#let poem(body, indent: 1.2em, par-spacing: 2em) = {
+  let count = state("poem-line", 0)
+
+  align(center)[
+    #block(width: auto)[
+      #set align(left)
+      #set par(justify: false, spacing: par-spacing)
+
+      #show par: it => {
+        count.update(0)
+        it
+      }
+
+      #show linebreak: it => {
+        count.update(n => n + 1)
+        context {
+          it
+          if calc.rem(count.get(), 2) == 1 {
+            h(indent)
+          }
+        }
+      }
+
+      #body
+    ]
+  ]
+}
+
+#import "@preview/in-dexter:0.7.2": index, indextype
+#let index-start = index.with(index-type: indextype.Start)
+#let index-end = index.with(index-type: indextype.End)
