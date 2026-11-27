@@ -90,25 +90,44 @@
 }
 
 #let cover(body) = {
+  let version = sys.inputs.at("version", default: "")
   set page(numbering: "1", footer: none)
-  align(center)[
-    #v(3cm)
+  context {
+    let h = page.height
 
-    #set text(size: 32pt, weight: "bold")
-    #title()
+    let top-space = if h > 250mm {
+      28%
+    } else {
+      12%
+    }
 
-    #v(0.5cm)
-    #set text(size: 16pt, style: "italic")
-    #context document.description
+    align(center)[
+      #block(height: h, width: 100%)[
+        #set align(center)
+        #v(top-space)
+        #set text(size: 32pt, weight: "bold")
+        #title()
 
-    #v(2cm)
-    #set text(size: 14pt)
-    #context document.author.join(" & ")
+        #v(1em)
+        #set text(size: 24pt, style: "italic")
+        #document.description
 
-    #v(1em)
-    #set text(size: 12pt)
-    #datetime.today().display("[year]-[month]-[day]")
-  ]
+        #v(1fr)
+
+        #set text(size: 14pt)
+        #document.author.join(" & ")
+
+        #v(2em)
+        #text(size: 12pt, style: "normal")[
+          #datetime.today().display("[year]-[month]-[day]")
+          #if version != none and version != "" [
+            · #version
+          ]
+        ]
+        #v(2em)
+      ]
+    ]
+  }
 
   pagebreak(weak: true)
   body
@@ -174,7 +193,7 @@
 
         set text(
           font: extra-font,
-          // size: 9pt,
+          size: 9pt,
         )
 
         if calc.odd(physical) {
@@ -189,7 +208,7 @@
     footer: context [
       #set text(
         font: extra-font,
-        // size: 9pt,
+        size: 10pt,
       )
       #align(center)[
         #counter(page).display("1")

@@ -29,6 +29,14 @@ jobs:
       - name: Setup Typst
         uses: typst-community/setup-typst@v5
 
+      - name: Get version
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            echo "VERSION=${GITHUB_REF_NAME}" >> $GITHUB_ENV
+          else
+            echo "VERSION=" >> $GITHUB_ENV
+          fi
+
       - name: Build PDF
         run: |
           papers=("a4" "a5")
@@ -37,7 +45,8 @@ jobs:
           for paper in "${papers[@]}"; do
             typst compile main.typ "${PATH_DIST}/$prefix-$paper.pdf" \
               --font-path ./fonts \
-              --input "paper=$paper"
+              --input "paper=$paper" \
+              --input version="$VERSION"
           done
 
       - name: Upload artifact

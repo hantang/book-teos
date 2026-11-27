@@ -10,7 +10,7 @@
   )
   set text(
     font: extra-font,
-    size: 0.85em,
+    size: 10pt,
     fill: gray.darken(60%),
   )
 
@@ -150,7 +150,11 @@
   align(center)[
     #block(width: auto)[
       #set align(left)
-      #set par(justify: false, spacing: par-spacing)
+      #set par(
+        justify: false,
+        spacing: par-spacing,
+        first-line-indent: 0pt,
+      )
 
       #show par: it => {
         count.update(0)
@@ -167,7 +171,7 @@
         }
       }
 
-      #body
+      #quote-style(body, inset: 0pt)
     ]
   ]
 }
