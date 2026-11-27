@@ -1,21 +1,31 @@
-#import "config.typ": extra-font
-// ==========================================
-// 1. Quote Style (Internal)
-// ==========================================
-
-#let quote-style(body, inset: 0.5em) = {
-  set par(
-    spacing: 0.5em,
-    leading: 0.3em,
-  )
+#import "config.typ": extra-font, para-indent
+#let set_font() = {
   set text(
     font: extra-font,
     size: 10pt,
     fill: gray.darken(60%),
   )
+}
+
+// ==========================================
+// 1. Quote Style (Internal)
+// ==========================================
+
+#let quote-style(body, inset: 0.5em, term: false, extra: false) = {
+  set par(
+    spacing: 0.5em,
+    leading: 0.3em,
+  )
+  set_font()
 
   pad(left: inset, right: inset)[
+    #if term {
+      h(para-indent)
+    }
     #body
+    #if extra {
+      parbreak()
+    }
   ]
 }
 
@@ -28,6 +38,7 @@
   inset: 0.5em,
   above: 0.5em,
   below: 0.5em,
+  term: false,
 ) = {
   linebreak()
   box(
@@ -43,7 +54,7 @@
       // fill: rgb("#00ff0022"),
       // stroke: (paint: green, thickness: 0.5pt),
     )[
-      #quote-style([#body #parbreak()], inset: inset)
+      #quote-style(body, inset: inset, term: term, extra: true)
     ],
   )
 }
@@ -60,6 +71,7 @@
   gutter: 12pt,
   row-gutter: 8pt,
   inset: 0.5em,
+  term: false,
 ) = {
   assert(
     type(left) == array and type(right) == array,
@@ -71,13 +83,14 @@
   )
 
   let make-cell(body, indent: true) = {
-    quote-style(
-      if indent {
-        [#body #parbreak()]
-      } else {
-        body
-      },
-      inset: inset,
+    box(
+      // fill: rgb("#ff000033"),
+      quote-style(
+        body,
+        inset: inset,
+        extra: indent,
+        term: term,
+      ),
     )
   }
 
@@ -99,6 +112,7 @@
 
   linebreak()
   box(
+    // fill: rgb("#00ff0022"),
     grid(
       columns: (1fr, 1fr),
       column-gutter: gutter,
@@ -131,7 +145,8 @@
   }
   let words = body.children.filter(c => not is-blank(c))
   let rows = calc.ceil(words.len() / cols)
-
+  set_font()
+  linebreak()
   pad(left: inset, right: inset)[#table(
     columns: (1fr,) * cols,
     inset: 0pt,
@@ -155,7 +170,7 @@
 
 #let small-upper(txt, size: 0.85em) = text(size: size, upper(txt))
 
-#let poem(body, indent: 1.2em, par-spacing: 2em) = {
+#let poem(body, par-spacing: 2em) = {
   let count = state("poem-line", 0)
 
   align(center)[
@@ -177,7 +192,7 @@
         context {
           it
           if calc.rem(count.get(), 2) == 1 {
-            h(indent)
+            h(para-indent)
           }
         }
       }

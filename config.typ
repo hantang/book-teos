@@ -1,5 +1,6 @@
 #let body-font = "EB Garamond"
 #let extra-font = "Libre Baskerville"
+#let para-indent = 1.2em
 
 #let config(body) = {
   // ==========================================
@@ -39,7 +40,7 @@
     // justify: true,
     linebreaks: "optimized",
     first-line-indent: (
-      amount: 1.2em,
+      amount: para-indent,
       all: true,
     ),
 
@@ -80,9 +81,10 @@
   }
 
   set terms(
-    indent: 1.2em,
+    indent: para-indent,
+    hanging-indent: -para-indent,
     tight: false,
-    // spacing: 1.5em,
+    spacing: 1.5em,
     separator: h(1em),
   )
 
