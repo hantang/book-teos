@@ -1,4 +1,4 @@
-#import "../components.typ": compares, poem, quotation, small-upper, index-start, index-end, index
+#import "../components.typ": compares, index, index-end, index-start, poem, quotation, small-upper
 
 = An Approach to Style <chap:approach>
 

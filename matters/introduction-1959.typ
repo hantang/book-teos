@@ -25,13 +25,13 @@ I treasure _The Elements of Style_ for its sharp advice, but I treasure it even 
 
 A few weeks ago I noticed a headline in the Times about Bonnie Prince Charlie: "#small-upper[CHARLES' TONSILS OUT.]" Immediately Rule 1 leapt to mind.
 #quotation[
-I. Form the possessive singular of nouns by adding's. Follow this rule whatever the final consonant. Thus write, 
+  I. Form the possessive singular of nouns by adding's. Follow this rule whatever the final consonant. Thus write,
 
-Charles's friend
+  Charles's friend
 
-Burns's poems
+  Burns's poems
 
-the witch's malice
+  the witch's malice
 ]
 Clearly, Will Strunk had foreseen, as far back as 1918, the dangerous tonsillectomy of a prince, in which the surgeon removes the tonsils and the _Times_ copy desk removes the final "s." He started his book with it. I commend Rule 1 to the _Times_ and I trust that Charles's throat, not Charles' throat, is mended.
 

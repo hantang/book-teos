@@ -33,7 +33,7 @@
         ‘God save thee, ancient Mariner!\
         From the fiends, that plague thee thus!--\ \
         #align(right)[Lyrical Ballads, 1800.]
-        ],
+      ],
     ),
   )
 
