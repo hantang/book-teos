@@ -1,0 +1,53 @@
+name: Build Typst PDF
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    env:
+      PATH_DIST: build
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Typst
+        uses: typst-community/setup-typst@v5
+
+      - name: Build PDF
+        run: |
+          papers=("a4" "a5")
+          mkdir -p build
+          for paper in "${papers[@]}"; do
+            typst compile main.typ "build/out-$paper.pdf" \
+              --font-path ./fonts \
+              --input "paper=$paper"
+          done
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v7
+        with:
+          path: ${{ env.PATH_DIST }}/*.pdf
+          if-no-files-found: error
+
+      - name: Create Release
+        if: github.ref_type == 'tag'
+        uses: softprops/action-gh-release@v3
+        with:
+          files: ${{ env.PATH_DIST }}/*.pdf
+          # generate_release_notes: true
