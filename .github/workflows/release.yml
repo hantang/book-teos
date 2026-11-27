@@ -2,8 +2,8 @@ name: Build Typst PDF
 
 on:
   push:
-    branches:
-      - main
+    # branches:
+    #   - main
     tags:
       - "v*"
   workflow_dispatch:
@@ -12,12 +12,12 @@ concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: true
 
-permissions:
-  contents: read
-
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
 
     env:
       PATH_DIST: build
@@ -32,9 +32,10 @@ jobs:
       - name: Build PDF
         run: |
           papers=("a4" "a5")
-          mkdir -p build
+          prefix="booklet"
+          mkdir -p "${PATH_DIST}"
           for paper in "${papers[@]}"; do
-            typst compile main.typ "build/out-$paper.pdf" \
+            typst compile main.typ "${PATH_DIST}/$prefix-$paper.pdf" \
               --font-path ./fonts \
               --input "paper=$paper"
           done
